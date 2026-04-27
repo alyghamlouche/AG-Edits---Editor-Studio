@@ -23,8 +23,8 @@
     "@radix-ui/react-tooltip": "^1.1.8",
     "@supabase/ssr": "^0.5.2",
     "@supabase/supabase-js": "^2.50.0",
-    "@tanstack/react-router": "^1.114.0",
-    "@tanstack/start": "^1.114.0",
+    "@tanstack/react-router": "^1.120.20",
+    "@tanstack/start": "^1.120.20",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^11.18.2",
@@ -32,11 +32,12 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "tailwind-merge": "^2.6.0",
-    "vinxi": "^0.5.3"
+    "vinxi": "0.5.3"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.1.0",
-    "@tanstack/router-plugin": "^1.114.0",
+    "@tanstack/router-generator": "^1.120.20",
+    "@tanstack/router-plugin": "^1.120.20",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "tailwindcss": "^4.1.0",
